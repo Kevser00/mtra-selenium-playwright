@@ -1,0 +1,5 @@
+tool,fault_mode,test_count,detected,average_time,detection_rate
+Playwright,password_bypass,5,5,0.84162,100.0
+Playwright,wrong_error_message,5,5,0.76908,100.0
+Selenium,password_bypass,5,5,1.8761400000000001,100.0
+Selenium,wrong_error_message,5,5,1.38554,100.0

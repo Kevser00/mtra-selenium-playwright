@@ -1,0 +1,4 @@
+
+tool,test_name,scenario,run_number,status,duration_seconds
+Selenium,successful_login,normal,1,PASSED,59.55
+Playwright,successful_login,normal,1,PASSED,10.76

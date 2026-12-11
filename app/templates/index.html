@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MTRA Test Platformu</title>
+</head>
+<body>
+
+    <h1>MTRA Test Platformu</h1>
+    <p>Selenium ve Playwright karşılaştırma projesi</p>
+
+    <h2>Giriş Yap</h2>
+
+    <form action="/login" method="POST">
+
+        <input type="hidden" id="fault_mode"
+               name="fault_mode" value="{{ fault_mode|default('') }}">
+
+        <input type="hidden" id="delay_seconds"
+               name="delay_seconds" value="0">
+
+        <input type="hidden" id="resilience_mode"
+               name="resilience_mode" value="">
+
+        <input type="hidden" id="attempt"
+               name="attempt" value="1">
+
+        <label for="username">Kullanıcı Adı:</label>
+        <input type="text" id="username" name="username">
+
+        <br><br>
+
+        <label for="password">Şifre:</label>
+        <input type="password" id="password" name="password">
+
+        <br><br>
+
+        {% if fault_mode != "missing_login_button" %}
+        <button type="submit">Giriş Yap</button>
+        {% endif %}
+
+    </form>
+
+    {% if message %}
+        <p id="login-message" data-status="{{ status }}">
+            {{ message }}
+        </p>
+    {% endif %}
+
+</body>
+</html>

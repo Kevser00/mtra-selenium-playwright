@@ -1,0 +1,11 @@
+scenario,tool,mtra_score
+Equal_Weights,Playwright,94.39838540548763
+Equal_Weights,Selenium,80.92499271542381
+Stability_Priority,Playwright,91.03741664878021
+Stability_Priority,Selenium,78.69575863267505
+Fault_Detection_Priority,Playwright,95.5187083243901
+Fault_Detection_Priority,Selenium,84.73999417233905
+Resilience_Priority,Playwright,95.5187083243901
+Resilience_Priority,Selenium,84.73999417233905
+Efficiency_Priority,Playwright,95.5187083243901
+Efficiency_Priority,Selenium,75.52422388434212

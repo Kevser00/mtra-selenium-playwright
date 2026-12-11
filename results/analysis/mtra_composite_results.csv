@@ -1,0 +1,3 @@
+tool,stability_score,fault_detection_score,resilience_score,efficiency_score,mtra_score
+Playwright,77.59354162195051,100.0,100.0,100.0,94.39838540548763
+Selenium,69.77882230167997,100.0,100.0,53.9211485600153,80.92499271542381

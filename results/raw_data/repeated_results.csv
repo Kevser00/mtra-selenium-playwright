@@ -1,0 +1,42 @@
+tool,test_name,scenario,run_number,status,duration_seconds
+Selenium,test_successful_login[1-5],normal,1,PASSED,1.4103
+Selenium,test_successful_login[2-5],normal,2,PASSED,1.1767
+Selenium,test_successful_login[3-5],normal,3,PASSED,1.7119
+Selenium,test_successful_login[4-5],normal,4,PASSED,3.646
+Selenium,test_successful_login[5-5],normal,5,PASSED,1.7176
+Playwright,test_successful_login[1-5],normal,1,PASSED,1.563
+Playwright,test_successful_login[2-5],normal,2,PASSED,0.7579
+Playwright,test_successful_login[3-5],normal,3,PASSED,0.7593
+Playwright,test_successful_login[4-5],normal,4,PASSED,0.7611
+Playwright,test_successful_login[5-5],normal,5,PASSED,0.765
+Selenium,test_login_error_detection[testuser-11111-wrong_password-\u015eifre hatal\u0131!-1-5],injected_faults,1,PASSED,1.9501
+Selenium,test_login_error_detection[testuser-11111-wrong_password-\u015eifre hatal\u0131!-2-5],injected_faults,1,PASSED,1.4442
+Selenium,test_login_error_detection[testuser-11111-wrong_password-\u015eifre hatal\u0131!-3-5],injected_faults,1,PASSED,0.7917
+Selenium,test_login_error_detection[testuser-11111-wrong_password-\u015eifre hatal\u0131!-4-5],injected_faults,1,PASSED,3.8113
+Selenium,test_login_error_detection[testuser-11111-wrong_password-\u015eifre hatal\u0131!-5-5],injected_faults,1,PASSED,1.3255
+Selenium,test_login_error_detection[yanlisuser-12345-wrong_username-Kullan\u0131c\u0131 ad\u0131 hatal\u0131!-1-5],injected_faults,1,PASSED,0.7722
+Selenium,test_login_error_detection[yanlisuser-12345-wrong_username-Kullan\u0131c\u0131 ad\u0131 hatal\u0131!-2-5],injected_faults,1,PASSED,1.5589
+Selenium,test_login_error_detection[yanlisuser-12345-wrong_username-Kullan\u0131c\u0131 ad\u0131 hatal\u0131!-3-5],injected_faults,1,PASSED,0.9958
+Selenium,test_login_error_detection[yanlisuser-12345-wrong_username-Kullan\u0131c\u0131 ad\u0131 hatal\u0131!-4-5],injected_faults,1,PASSED,1.3263
+Selenium,test_login_error_detection[yanlisuser-12345-wrong_username-Kullan\u0131c\u0131 ad\u0131 hatal\u0131!-5-5],injected_faults,1,PASSED,1.0051
+Playwright,test_login_error_detection[testuser-11111-wrong_password-\u015eifre hatal\u0131!-1-5],injected_faults,1,PASSED,1.5297
+Playwright,test_login_error_detection[testuser-11111-wrong_password-\u015eifre hatal\u0131!-2-5],injected_faults,1,PASSED,0.7785
+Playwright,test_login_error_detection[testuser-11111-wrong_password-\u015eifre hatal\u0131!-3-5],injected_faults,1,PASSED,0.7817
+Playwright,test_login_error_detection[testuser-11111-wrong_password-\u015eifre hatal\u0131!-4-5],injected_faults,1,PASSED,0.7534
+Playwright,test_login_error_detection[testuser-11111-wrong_password-\u015eifre hatal\u0131!-5-5],injected_faults,1,PASSED,0.7629
+Playwright,test_login_error_detection[yanlisuser-12345-wrong_username-Kullan\u0131c\u0131 ad\u0131 hatal\u0131!-1-5],injected_faults,1,PASSED,0.8079
+Playwright,test_login_error_detection[yanlisuser-12345-wrong_username-Kullan\u0131c\u0131 ad\u0131 hatal\u0131!-2-5],injected_faults,1,PASSED,0.7758
+Playwright,test_login_error_detection[yanlisuser-12345-wrong_username-Kullan\u0131c\u0131 ad\u0131 hatal\u0131!-3-5],injected_faults,1,PASSED,0.7665
+Playwright,test_login_error_detection[yanlisuser-12345-wrong_username-Kullan\u0131c\u0131 ad\u0131 hatal\u0131!-4-5],injected_faults,1,PASSED,0.767
+Playwright,test_login_error_detection[yanlisuser-12345-wrong_username-Kullan\u0131c\u0131 ad\u0131 hatal\u0131!-5-5],injected_faults,1,PASSED,0.7671
+Selenium,test_fault_detection[password_bypass],normal,1,PASSED,1.4768
+Selenium,test_fault_detection[wrong_error_message],normal,1,PASSED,1.5421
+Playwright,test_fault_detection[password_bypass],normal,1,PASSED,0.916
+Playwright,test_fault_detection[wrong_error_message],normal,1,PASSED,0.7722
+Selenium,test_server_delay[2],normal,1,PASSED,14.5472
+Selenium,test_server_delay[5],normal,1,PASSED,7.4634
+Selenium,test_server_delay[8],normal,1,PASSED,8.933
+Playwright,test_server_delay[2],normal,1,PASSED,6.0053
+Playwright,test_server_delay[5],normal,1,PASSED,5.7941
+Playwright,test_server_delay[8],normal,1,PASSED,8.8209
+Selenium,test_successful_login,normal,1,PASSED,1.9159

@@ -1,0 +1,7 @@
+tool,fault_mode,test_count,passed,detected,mean_time,std_time,min_time,max_time,success_rate
+Playwright,incorrect_redirect,10,10,10,0.7605500000000001,0.02337041101716251,0.7246,0.8111,100.0
+Playwright,missing_login_button,10,10,10,0.76136,0.25417612528848316,0.6566,1.4807,100.0
+Playwright,session_failure,10,10,10,0.7757400000000001,0.01846318860146681,0.7553,0.8139,100.0
+Selenium,incorrect_redirect,10,10,10,1.24184,0.3361767564177446,0.7624,1.6922,100.0
+Selenium,missing_login_button,10,10,10,1.0604200000000001,0.49301703328699625,0.6302,2.281,100.0
+Selenium,session_failure,10,10,10,1.40792,0.286861762294431,0.768,1.8977,100.0
